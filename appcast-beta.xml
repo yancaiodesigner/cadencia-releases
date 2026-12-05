@@ -4,16 +4,13 @@
     <title>Cadência Beta</title>
     <item>
       <title>Cadência Beta 1.0</title>
-      <pubDate>Sat, 05 Dec 2026 16:52:12 +0000</pubDate>
-      <sparkle:version>21</sparkle:version>
+      <pubDate>Sat, 05 Dec 2026 21:18:56 +0000</pubDate>
+      <sparkle:version>22</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Visual novo (teste): abas em pílula no topo e painel lateral por seção</li>
-<li>Cores grafite, botão principal branco e azul só no que está ativo</li>
-<li>Painel com mapa de calor azul, formatos do mês e gráfico de ritmo de publicação</li>
-<li>Trocar de conta, Ajustes e Sair de vez ficam no avatar, no canto da barra</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-21/Cadencia-Beta-21.zip"
-                 type="application/octet-stream" sparkle:edSignature="Cjn+YI7WVe8Loaz/OCq/QqxKvLDwzHODrLFrXsubYYa371YhqbvGfZ8hK61Y8BL3ax347H/3mdn3fW7IFsS+BA==" length="7115315" />
+      <description><![CDATA[<ul><li>Barra de cima corrigida: abas, Novo post e conta no tamanho certo, sem sobrepor a tela.</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-22/Cadencia-Beta-22.zip"
+                 type="application/octet-stream" sparkle:edSignature="72Ta1M57dnf7Pa91z8Pu3kPVCLOIRt5mjz63t2x6/S8gBx9LGk5z+i2gmBDvYUni/Ruoy2cyFd76IxnTLz6aCQ==" length="7128015" />
     </item>
   </channel>
 </rss>
