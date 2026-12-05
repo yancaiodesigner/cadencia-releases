@@ -4,13 +4,13 @@
     <title>Cadência Beta</title>
     <item>
       <title>Cadência Beta 1.0</title>
-      <pubDate>Sat, 05 Dec 2026 23:17:33 +0000</pubDate>
-      <sparkle:version>24</sparkle:version>
+      <pubDate>Sat, 05 Dec 2026 23:42:46 +0000</pubDate>
+      <sparkle:version>25</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Ajustes finos do visual novo: botões da janela alinhados à marca, Feed alinhado com curtidas, comentários e métricas, Agenda do dia na largura toda com resumo, menu da conta troca de conta tocando no perfil, menos atalhos de +</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-24/Cadencia-Beta-24.zip"
-                 type="application/octet-stream" sparkle:edSignature="Wl2pmmotdb9fMu7j5Sw/pp8KbqE14OOqcI2Z4YmlRtsVx2EnS4Zz3BYoTqTpYaqRlu5VsrbHTY3wy15NbTMNDQ==" length="8336532" />
+      <description><![CDATA[<ul><li>Pop-up de criação de post igual ao desenho novo e Novo post de volta na aba Criação</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-25/Cadencia-Beta-25.zip"
+                 type="application/octet-stream" sparkle:edSignature="iLQLzhm2ek1WG1T+Ysckh/ceSIDUxgLTiTE5LTHyoetyt0yWq799wQMgwqjVuRM80uMonMcbIM5gjPc1gvdfBQ==" length="8377989" />
     </item>
   </channel>
 </rss>
