@@ -4,13 +4,13 @@
     <title>Cadência Beta</title>
     <item>
       <title>Cadência Beta 1.0</title>
-      <pubDate>Sun, 06 Dec 2026 00:21:35 +0000</pubDate>
-      <sparkle:version>26</sparkle:version>
+      <pubDate>Sun, 06 Dec 2026 00:32:05 +0000</pubDate>
+      <sparkle:version>27</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Logo do app na barra de cima, marca na margem certa em tela cheia e criação de post só pelo botão Novo post</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-26/Cadencia-Beta-26.zip"
-                 type="application/octet-stream" sparkle:edSignature="niytb0ukTIXNWXtJRD0wpw+HkgL68CkgFs8zn6jJKixC/5WLYwLw5C9aTPymWLmk/OyKSA+eZLKwQiT0+v6jAg==" length="8388729" />
+      <description><![CDATA[<ul><li>Atalho Hoje no Planejar, Agenda do dia e Histórico mais parecidos com o desenho novo</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-27/Cadencia-Beta-27.zip"
+                 type="application/octet-stream" sparkle:edSignature="bdScdO8+FPVsnLyzfxL4JjnsyU9Fi+rmhPCEe4oaQFyZxnRp4uDkggcOnUGLxeCiZlEoI7r7B1jhrUkJlMs1Bw==" length="8396489" />
     </item>
   </channel>
 </rss>
