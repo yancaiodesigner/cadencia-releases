@@ -4,13 +4,13 @@
     <title>Cadência Beta</title>
     <item>
       <title>Cadência Beta 1.0</title>
-      <pubDate>Sun, 06 Dec 2026 00:32:05 +0000</pubDate>
-      <sparkle:version>27</sparkle:version>
+      <pubDate>Sun, 06 Dec 2026 00:42:04 +0000</pubDate>
+      <sparkle:version>28</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Atalho Hoje no Planejar, Agenda do dia e Histórico mais parecidos com o desenho novo</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-27/Cadencia-Beta-27.zip"
-                 type="application/octet-stream" sparkle:edSignature="bdScdO8+FPVsnLyzfxL4JjnsyU9Fi+rmhPCEe4oaQFyZxnRp4uDkggcOnUGLxeCiZlEoI7r7B1jhrUkJlMs1Bw==" length="8396489" />
+      <description><![CDATA[<ul><li>Página Datas e lembretes no Planejar e ritmo do lote direto na tela de Lotes</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-28/Cadencia-Beta-28.zip"
+                 type="application/octet-stream" sparkle:edSignature="173J39EradxSnu/hDUFsNkk9eGGGWuBVGPJ29TcrCmklKsJ2ZRJOgr4+w/LjD5pdl0Zjv9cfXbYPfQDp6rDhDA==" length="8668589" />
     </item>
   </channel>
 </rss>
