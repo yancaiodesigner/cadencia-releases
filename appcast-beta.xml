@@ -4,13 +4,13 @@
     <title>Cadência Beta</title>
     <item>
       <title>Cadência Beta 1.0</title>
-      <pubDate>Mon, 07 Dec 2026 13:26:15 +0000</pubDate>
-      <sparkle:version>39</sparkle:version>
+      <pubDate>Mon, 07 Dec 2026 13:35:52 +0000</pubDate>
+      <sparkle:version>40</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Correções: Ignorar falhas por conta, painel do Feed ao trocar de conta, médias de visualizações e alcance, cursor do gráfico e topo do lote em janela estreita</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-39/Cadencia-Beta-39.zip"
-                 type="application/octet-stream" sparkle:edSignature="hc1sjEF9ZtMmVn/hzC8YxLBN099jv9iVGIfR/5AKKdKGm6dWVH2/+PL80eNcId9uq5QcE4ZD3CH3VcOk/lxeAg==" length="8965091" />
+      <description><![CDATA[<ul><li>Em tela cheia, os botões de fechar, minimizar e sair da tela cheia voltam a aparecer quando a barra de menus desce.</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-40/Cadencia-Beta-40.zip"
+                 type="application/octet-stream" sparkle:edSignature="WZacbh0drZwEOVC/b7fQXeN5uFn8qGJj4fVzLzljBLdSJrSf7J1hh9EUUeSna9PWitSaZTduBAj/cfj0mKnCAQ==" length="8958104" />
     </item>
   </channel>
 </rss>
