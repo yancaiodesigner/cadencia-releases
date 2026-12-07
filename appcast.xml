@@ -4,13 +4,15 @@
     <title>Cadência</title>
     <item>
       <title>Cadência 1.0</title>
-      <pubDate>Mon, 07 Dec 2026 13:53:36 +0000</pubDate>
-      <sparkle:version>43</sparkle:version>
+      <pubDate>Mon, 07 Dec 2026 20:01:47 +0000</pubDate>
+      <sparkle:version>46</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Em tela cheia, a marca fica na margem e os botões da janela aparecem por cima quando a barra de menus desce.</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/v43/Cadencia-43.zip"
-                 type="application/octet-stream" sparkle:edSignature="yiwvrspEDhw/WpNO3kvFL63wj0sEavPsSiYISfMwHoHbHk+zDWVSYd/T2IhQWUr7zuFQQQf7BaEJZciSYNbfAw==" length="8427715" />
+      <description><![CDATA[<ul><li>Criar com a página completa de Novo post; o botão Novo post abre um pop-up onde o post inteiro é feito (tipo, mídia e legenda, quando sai)</li>
+<li>Abertura animada: a estrela cadente cruza a tela e forma o logo ao abrir o app</li>
+<li>Um clique ou Esc pula a abertura; com Reduzir movimento ligado ela não aparece</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/v46/Cadencia-46.zip"
+                 type="application/octet-stream" sparkle:edSignature="dMn2/3wgAj6a/Kns/ic6NbgqMKF3M1fblLt3klmh5KL636vGRJV7+cOQKgpuydvdy9kZ+DRxOaf/pIMRUSOuDg==" length="8657541" />
     </item>
   </channel>
 </rss>
