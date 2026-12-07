@@ -4,13 +4,13 @@
     <title>Cadência Beta</title>
     <item>
       <title>Cadência Beta 1.0</title>
-      <pubDate>Mon, 07 Dec 2026 05:16:10 +0000</pubDate>
-      <sparkle:version>34</sparkle:version>
+      <pubDate>Mon, 07 Dec 2026 12:19:17 +0000</pubDate>
+      <sparkle:version>36</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Todos os botões principais ficaram lisos, como o Novo post</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-34/Cadencia-Beta-34.zip"
-                 type="application/octet-stream" sparkle:edSignature="6P+NX3NNZJzdG6qRf5kU1Kb0ZyQFue3FCjFPEa6YbFbREfSmmpWZ/7MFj0R2B47H2sHkFK8NbaV53oJ9sWmZCg==" length="8750042" />
+      <description><![CDATA[<ul><li>Agenda mostra ponto vermelho nos dias com erro e o dia de hoje fica mais discreto. Aviso de posts que não saíram ganha o botão Ignorar. No gráfico de ritmo, passe o mouse para ver o número de cada dia. Popup de criar sem brilho azul e botão Usar como capa em uma linha.</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-36/Cadencia-Beta-36.zip"
+                 type="application/octet-stream" sparkle:edSignature="MuFmR2aE2MfbG78rmdnvY6eFDy916Wycp/6wWST8oxN3FA344gY5qynctXBUq4waZOqRa2vqh+EG87np46qJBQ==" length="8775485" />
     </item>
   </channel>
 </rss>
