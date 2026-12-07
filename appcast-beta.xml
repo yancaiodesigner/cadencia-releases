@@ -4,16 +4,13 @@
     <title>Cadência Beta</title>
     <item>
       <title>Cadência Beta 1.0</title>
-      <pubDate>Mon, 07 Dec 2026 04:30:27 +0000</pubDate>
-      <sparkle:version>32</sparkle:version>
+      <pubDate>Mon, 07 Dec 2026 05:11:16 +0000</pubDate>
+      <sparkle:version>33</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Para de pedir a senha a cada atualização (o Mac pede só mais uma vez, ao abrir esta versão)</li>
-<li>Agenda numa visão só: os dias enfileirados, a linha do tempo e o resumo do dia</li>
-<li>Calendário e Painel só com as setas para trocar de mês</li>
-<li>Ajustes ocupam toda a lateral direita, com um card para cada conta e as abas Contas, Avisos e IA e Personalização</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-32/Cadencia-Beta-32.zip"
-                 type="application/octet-stream" sparkle:edSignature="3z2+qMBtdTxrK+DySaHdJfjAe1SclYPJDdoCds3PJTl1/EBURKwO8WlClKphPw5NZyCM4oNiZREAl5ToWptaAg==" length="8758473" />
+      <description><![CDATA[<ul><li>Botão Novo post liso e branco, com o + junto do texto</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-33/Cadencia-Beta-33.zip"
+                 type="application/octet-stream" sparkle:edSignature="mAexhdLJ9Pc8Wx1AmKmX0hH5sJH/XmC0Y44kT0h2NlblklSkeI2Ciopz+W76J6Yq7FxnsXbu4NjDjr1fp+55Cw==" length="8754452" />
     </item>
   </channel>
 </rss>
