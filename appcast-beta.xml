@@ -4,13 +4,13 @@
     <title>Cadência Beta</title>
     <item>
       <title>Cadência Beta 1.0</title>
-      <pubDate>Mon, 07 Dec 2026 13:47:30 +0000</pubDate>
-      <sparkle:version>42</sparkle:version>
+      <pubDate>Mon, 07 Dec 2026 14:28:36 +0000</pubDate>
+      <sparkle:version>44</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Em tela cheia, a marca volta para a margem e os botões da janela aparecem por cima quando a barra de menus desce.</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-42/Cadencia-Beta-42.zip"
-                 type="application/octet-stream" sparkle:edSignature="By5/6dj4Ez9Imo8Ov9l1jgv6eMmDOcmXWM0dKy+rPLhyNvC2AuxJVBsu5HyqJ4lufsBwHzBEK2pVW9fO5/5kCw==" length="8965074" />
+      <description><![CDATA[<ul><li>Criar com a página completa de Novo post; o botão Novo post abre um pop-up onde o post inteiro é feito (tipo, mídia e legenda, quando sai)</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-44/Cadencia-Beta-44.zip"
+                 type="application/octet-stream" sparkle:edSignature="JYUPjFmMZw9SYmB0UMY4q66eo8GAxrmDTfvN+v4V+Y/P7C8xZZyJC1KDy41CQLf5GL1+zD5AEAGyEMX4cmMsAQ==" length="9136312" />
     </item>
   </channel>
 </rss>
