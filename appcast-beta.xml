@@ -4,13 +4,17 @@
     <title>Cadência Beta</title>
     <item>
       <title>Cadência Beta 1.0</title>
-      <pubDate>Mon, 07 Dec 2026 03:37:45 +0000</pubDate>
-      <sparkle:version>29</sparkle:version>
+      <pubDate>Mon, 07 Dec 2026 03:47:03 +0000</pubDate>
+      <sparkle:version>30</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Pop-up do Novo post abre por cima da tela atual e Cancelar só fecha; aba Criar não abre mais o pop-up; Lotes com seta para mostrar as pastas; menu do canto reservado ao usuário e cresce ao abrir; contas conectadas com foto na Visão geral</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-29/Cadencia-Beta-29.zip"
-                 type="application/octet-stream" sparkle:edSignature="vEb75bP0ulQ6Eksr4/rjifU+MAzLh0q0bd+eWZWpBQ5jm2B7ON/cJdlV/EV7d/sQJK38HzmGwmjR6LNH6W8xBQ==" length="8726156" />
+      <description><![CDATA[<ul><li>Agenda só com Lista e Dia, com os dias enfileirados no topo do Dia</li>
+<li>Planejar sem Formatos e sem Hoje; Datas e lembretes fica escondido na seta do Calendário</li>
+<li>Histórico: botão de voltar, e a barra lateral volta para a lista; quadro do post alinhado</li>
+<li>Calendário: lista de lembretes marcados e o nome do mês (Mês atual, Mês que vem...) nas setas</li>
+<li>Corrige a assinatura da atualização</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-30/Cadencia-Beta-30.zip"
+                 type="application/octet-stream" sparkle:edSignature="Mht4uDeSZF8VkIBY5XwBfJ6NwNix0Mt+8zg4Tj01qfCwtIODnachF/qOf2Mtp8AK3w50KIDu6E+/Dx6wIOIYBw==" length="8797596" />
     </item>
   </channel>
 </rss>
