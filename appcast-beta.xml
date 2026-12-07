@@ -4,13 +4,13 @@
     <title>Cadência Beta</title>
     <item>
       <title>Cadência Beta 1.0</title>
-      <pubDate>Sun, 06 Dec 2026 00:42:04 +0000</pubDate>
-      <sparkle:version>28</sparkle:version>
+      <pubDate>Mon, 07 Dec 2026 03:37:45 +0000</pubDate>
+      <sparkle:version>29</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Página Datas e lembretes no Planejar e ritmo do lote direto na tela de Lotes</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-28/Cadencia-Beta-28.zip"
-                 type="application/octet-stream" sparkle:edSignature="173J39EradxSnu/hDUFsNkk9eGGGWuBVGPJ29TcrCmklKsJ2ZRJOgr4+w/LjD5pdl0Zjv9cfXbYPfQDp6rDhDA==" length="8668589" />
+      <description><![CDATA[<ul><li>Pop-up do Novo post abre por cima da tela atual e Cancelar só fecha; aba Criar não abre mais o pop-up; Lotes com seta para mostrar as pastas; menu do canto reservado ao usuário e cresce ao abrir; contas conectadas com foto na Visão geral</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-29/Cadencia-Beta-29.zip"
+                 type="application/octet-stream"  />
     </item>
   </channel>
 </rss>
