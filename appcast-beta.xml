@@ -10,7 +10,7 @@
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<ul><li>Pop-up do Novo post abre por cima da tela atual e Cancelar só fecha; aba Criar não abre mais o pop-up; Lotes com seta para mostrar as pastas; menu do canto reservado ao usuário e cresce ao abrir; contas conectadas com foto na Visão geral</li></ul>]]></description>
       <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-29/Cadencia-Beta-29.zip"
-                 type="application/octet-stream"  />
+                 type="application/octet-stream" sparkle:edSignature="vEb75bP0ulQ6Eksr4/rjifU+MAzLh0q0bd+eWZWpBQ5jm2B7ON/cJdlV/EV7d/sQJK38HzmGwmjR6LNH6W8xBQ==" length="8726156" />
     </item>
   </channel>
 </rss>
