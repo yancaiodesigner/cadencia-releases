@@ -4,13 +4,13 @@
     <title>Cadência</title>
     <item>
       <title>Cadência 1.0</title>
-      <pubDate>Mon, 07 Dec 2026 13:38:18 +0000</pubDate>
-      <sparkle:version>41</sparkle:version>
+      <pubDate>Mon, 07 Dec 2026 13:53:36 +0000</pubDate>
+      <sparkle:version>43</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Lote agendado em linha do tempo com os dias do período. Feed com painel de desempenho (curtidas, comentários, visualizações e alcance) e celular maior. Agenda com ponto vermelho nos dias com erro e hoje mais discreto. Botão Ignorar no aviso de posts que não saíram. Gráfico da Visão geral arrastável. Menu de conta com foto. Botões da janela voltam em tela cheia.</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/v41/Cadencia-41.zip"
-                 type="application/octet-stream" sparkle:edSignature="n+di40HNs83YrIdl4qXVxAkJVIojjRUVRxIoGHxn1u3CtQNksV7WAgWszsDt9YCOebANlXGT6l3D3ZAIlBycCA==" length="8420708" />
+      <description><![CDATA[<ul><li>Em tela cheia, a marca fica na margem e os botões da janela aparecem por cima quando a barra de menus desce.</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/v43/Cadencia-43.zip"
+                 type="application/octet-stream" sparkle:edSignature="yiwvrspEDhw/WpNO3kvFL63wj0sEavPsSiYISfMwHoHbHk+zDWVSYd/T2IhQWUr7zuFQQQf7BaEJZciSYNbfAw==" length="8427715" />
     </item>
   </channel>
 </rss>
