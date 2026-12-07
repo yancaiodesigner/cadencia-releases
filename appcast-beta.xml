@@ -4,13 +4,13 @@
     <title>Cadência Beta</title>
     <item>
       <title>Cadência Beta 1.0</title>
-      <pubDate>Mon, 07 Dec 2026 13:35:52 +0000</pubDate>
-      <sparkle:version>40</sparkle:version>
+      <pubDate>Mon, 07 Dec 2026 13:47:30 +0000</pubDate>
+      <sparkle:version>42</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Em tela cheia, os botões de fechar, minimizar e sair da tela cheia voltam a aparecer quando a barra de menus desce.</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-40/Cadencia-Beta-40.zip"
-                 type="application/octet-stream" sparkle:edSignature="WZacbh0drZwEOVC/b7fQXeN5uFn8qGJj4fVzLzljBLdSJrSf7J1hh9EUUeSna9PWitSaZTduBAj/cfj0mKnCAQ==" length="8958104" />
+      <description><![CDATA[<ul><li>Em tela cheia, a marca volta para a margem e os botões da janela aparecem por cima quando a barra de menus desce.</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-42/Cadencia-Beta-42.zip"
+                 type="application/octet-stream" sparkle:edSignature="By5/6dj4Ez9Imo8Ov9l1jgv6eMmDOcmXWM0dKy+rPLhyNvC2AuxJVBsu5HyqJ4lufsBwHzBEK2pVW9fO5/5kCw==" length="8965074" />
     </item>
   </channel>
 </rss>
