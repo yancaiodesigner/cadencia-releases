@@ -4,17 +4,14 @@
     <title>Cadência Beta</title>
     <item>
       <title>Cadência Beta 1.0</title>
-      <pubDate>Mon, 07 Dec 2026 03:47:03 +0000</pubDate>
-      <sparkle:version>30</sparkle:version>
+      <pubDate>Mon, 07 Dec 2026 03:53:14 +0000</pubDate>
+      <sparkle:version>31</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Agenda só com Lista e Dia, com os dias enfileirados no topo do Dia</li>
-<li>Planejar sem Formatos e sem Hoje; Datas e lembretes fica escondido na seta do Calendário</li>
-<li>Histórico: botão de voltar, e a barra lateral volta para a lista; quadro do post alinhado</li>
-<li>Calendário: lista de lembretes marcados e o nome do mês (Mês atual, Mês que vem...) nas setas</li>
-<li>Corrige a assinatura da atualização</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-30/Cadencia-Beta-30.zip"
-                 type="application/octet-stream" sparkle:edSignature="Mht4uDeSZF8VkIBY5XwBfJ6NwNix0Mt+8zg4Tj01qfCwtIODnachF/qOf2Mtp8AK3w50KIDu6E+/Dx6wIOIYBw==" length="8797596" />
+      <description><![CDATA[<ul><li>Ajustes agora abrem num painel pela direita, por cima da tela em que você está, com abas Contas, Avisos, IA e Aparência</li>
+<li>Atalhos de teclado com as teclas desenhadas</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-31/Cadencia-Beta-31.zip"
+                 type="application/octet-stream" sparkle:edSignature="2PkNbdm1IHFg9+ZmzzKy03/GhSZsVrYW9tyxRF+wLXrZTst97k9ofA/Vhsb6dwv2uNBgopjzncPf5vKgNR+TAg==" length="8816693" />
     </item>
   </channel>
 </rss>
