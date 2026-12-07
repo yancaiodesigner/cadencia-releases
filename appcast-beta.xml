@@ -4,13 +4,13 @@
     <title>Cadência Beta</title>
     <item>
       <title>Cadência Beta 1.0</title>
-      <pubDate>Mon, 07 Dec 2026 12:52:16 +0000</pubDate>
-      <sparkle:version>37</sparkle:version>
+      <pubDate>Mon, 07 Dec 2026 13:17:23 +0000</pubDate>
+      <sparkle:version>38</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Calendário da visão geral mais discreto, com o dia de hoje destacado de outro jeito. A bolinha do gráfico agora é arrastada com o mouse. Menu de conta alinhado e com a foto do perfil. Cabeçalho do lote mais limpo. Card do post no histórico na mesma cor dos outros.</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-37/Cadencia-Beta-37.zip"
-                 type="application/octet-stream" sparkle:edSignature="DKdn801uC9MSeJNQHDNerptEo8u2unyrB1vZgrVnV9rVnQmM0XtfNRqGZEolVm5JKbUTCyNgS/hXmFO487u5Dw==" length="8807542" />
+      <description><![CDATA[<ul><li>Lote agendado em linha do tempo com os dias do período. Feed com painel de desempenho (curtidas, comentários, visualizações, alcance e o post em destaque) e celular maior. Agenda com ponto vermelho no lugar do azul nos dias com erro.</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-38/Cadencia-Beta-38.zip"
+                 type="application/octet-stream" sparkle:edSignature="yOMlYzfjTUes1VBQ0TavSVNvDK9ypXD5Q8jx07NcOgREfhvVoxdzX31KZrxkYTwjLpKsyMgRwRZUx2kuY3BdAQ==" length="8955414" />
     </item>
   </channel>
 </rss>
