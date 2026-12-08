@@ -4,13 +4,13 @@
     <title>Cadência Beta</title>
     <item>
       <title>Cadência Beta 1.0</title>
-      <pubDate>Tue, 08 Dec 2026 11:57:08 +0000</pubDate>
-      <sparkle:version>50</sparkle:version>
+      <pubDate>Tue, 08 Dec 2026 12:10:43 +0000</pubDate>
+      <sparkle:version>51</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Sem barras de rolagem visíveis nas telas do app</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-50/Cadencia-Beta-50.zip"
-                 type="application/octet-stream" sparkle:edSignature="/NFEtGBFbyAReaaOSN0LibHPywDVK9if3CIPR4sJ1q//495NU4u4vgWAg2SVHah+tkJz5jr00l7hhptaGJEZAA==" length="10165409" />
+      <description><![CDATA[<ul><li>Mais segurança no login; o aviso de Sair de vez agora diz que os posts da nuvem continuam saindo</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-51/Cadencia-Beta-51.zip"
+                 type="application/octet-stream" sparkle:edSignature="QbGyLhl5uwo3XKT5+0g7olopem/77V8Lv7H8DumiB+/l4gbnQiuZnIsF3MzKMu8meZM9jHFKjt8CwgLh7mfYBw==" length="10167631" />
     </item>
   </channel>
 </rss>
