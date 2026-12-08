@@ -4,13 +4,13 @@
     <title>Cadência Beta</title>
     <item>
       <title>Cadência Beta 1.0</title>
-      <pubDate>Tue, 08 Dec 2026 16:05:41 +0000</pubDate>
-      <sparkle:version>52</sparkle:version>
+      <pubDate>Tue, 08 Dec 2026 16:32:42 +0000</pubDate>
+      <sparkle:version>53</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Arrumação interna do app, sem mudar o jeito de usar. Correções: o aviso de hashtags mostra o limite certo (5); rascunho com legenda acima do limite não é publicado; a tela Datas avisa quando a cidade também vai para a IA.</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-52/Cadencia-Beta-52.zip"
-                 type="application/octet-stream" sparkle:edSignature="7dVEt9AQmJ7hfI84HMpqJXrcte2PfptQsivNTaPx1q2y8rEqpmpE7Bdx9mHNTnsrLpcwy5ocpCDNx71bBdsFCQ==" length="10142899" />
+      <description><![CDATA[<ul><li>Quando a renovação do acesso de uma conta do Instagram falha, o app tenta de novo sozinho e avisa em Ajustes (e numa notificação) se o Instagram recusar o acesso ou se ele estiver perto de vencer.</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-53/Cadencia-Beta-53.zip"
+                 type="application/octet-stream" sparkle:edSignature="Y6GN6CGFgVYMrLfsxSwLkKfBQGgLCcWph6fOf2pIdTdKezPcAEEMXSrjtVelYjekS+MB4bniiuB0hFHZ44OuCQ==" length="10152876" />
     </item>
   </channel>
 </rss>
