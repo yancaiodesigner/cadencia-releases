@@ -4,13 +4,13 @@
     <title>Cadência Beta</title>
     <item>
       <title>Cadência Beta 1.0</title>
-      <pubDate>Tue, 08 Dec 2026 12:10:43 +0000</pubDate>
-      <sparkle:version>51</sparkle:version>
+      <pubDate>Tue, 08 Dec 2026 16:05:41 +0000</pubDate>
+      <sparkle:version>52</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Mais segurança no login; o aviso de Sair de vez agora diz que os posts da nuvem continuam saindo</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-51/Cadencia-Beta-51.zip"
-                 type="application/octet-stream" sparkle:edSignature="QbGyLhl5uwo3XKT5+0g7olopem/77V8Lv7H8DumiB+/l4gbnQiuZnIsF3MzKMu8meZM9jHFKjt8CwgLh7mfYBw==" length="10167631" />
+      <description><![CDATA[<ul><li>Arrumação interna do app, sem mudar o jeito de usar. Correções: o aviso de hashtags mostra o limite certo (5); rascunho com legenda acima do limite não é publicado; a tela Datas avisa quando a cidade também vai para a IA.</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-52/Cadencia-Beta-52.zip"
+                 type="application/octet-stream" sparkle:edSignature="7dVEt9AQmJ7hfI84HMpqJXrcte2PfptQsivNTaPx1q2y8rEqpmpE7Bdx9mHNTnsrLpcwy5ocpCDNx71bBdsFCQ==" length="10142899" />
     </item>
   </channel>
 </rss>
