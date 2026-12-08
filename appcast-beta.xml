@@ -4,15 +4,15 @@
     <title>Cadência Beta</title>
     <item>
       <title>Cadência Beta 1.0</title>
-      <pubDate>Tue, 08 Dec 2026 05:11:30 +0000</pubDate>
-      <sparkle:version>47</sparkle:version>
+      <pubDate>Tue, 08 Dec 2026 10:37:53 +0000</pubDate>
+      <sparkle:version>48</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Entrada com e-mail e senha. O master pode aprovar pedidos e revogar acessos.</li>
-<li>Primeira entrada confirma o vínculo com os dados existentes deste Mac.</li>
-<li>Publicação na nuvem pelo ambiente de teste, restrita a @beta.cadencia.</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-47/Cadencia-Beta-47.zip"
-                 type="application/octet-stream" sparkle:edSignature="zjAAwot+42bHy4L7R2tSPIwTiFcNMy4/MNkTuSZ1b5eCc7tnYe8ZxJAVP1DNcg4mDIJGSf9wRHB3/RfDFUZTCQ==" length="10154102" />
+      <description><![CDATA[<ul><li>Se o Mac estiver ligado a outra conta, agora dá para passar os dados para a sua conta</li>
+<li>Nos Ajustes, a nuvem pode passar para a sua conta quando guardava agendamentos de outra</li>
+<li>Sair de todos os aparelhos não deixa mais você preso na conta</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-48/Cadencia-Beta-48.zip"
+                 type="application/octet-stream" sparkle:edSignature="qjZkO/gijdJg4iHipeLMCY/kilkxLELLdaRo8j/tH4SxPj20LUzA0KV9ZupSmJS0P6awHrE5K19CSyt/oNscDQ==" length="10192052" />
     </item>
   </channel>
 </rss>
