@@ -4,14 +4,15 @@
     <title>Cadência Beta</title>
     <item>
       <title>Cadência Beta 1.0</title>
-      <pubDate>Mon, 07 Dec 2026 14:34:25 +0000</pubDate>
-      <sparkle:version>45</sparkle:version>
+      <pubDate>Tue, 08 Dec 2026 05:11:30 +0000</pubDate>
+      <sparkle:version>47</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Abertura animada: a estrela cadente cruza a tela e forma o logo ao abrir o app</li>
-<li>Um clique ou Esc pula a abertura; com Reduzir movimento ligado ela não aparece</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-45/Cadencia-Beta-45.zip"
-                 type="application/octet-stream" sparkle:edSignature="6YgiM0OzMCuNxjHcKifakARDGckt1IjJfI8V+1S16KM4xkteU5bREOXkg4dhxBCUIHECzrllCL3rx8v4jO+fBQ==" length="9194904" />
+      <description><![CDATA[<ul><li>Entrada com e-mail e senha. O master pode aprovar pedidos e revogar acessos.</li>
+<li>Primeira entrada confirma o vínculo com os dados existentes deste Mac.</li>
+<li>Publicação na nuvem pelo ambiente de teste, restrita a @beta.cadencia.</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-47/Cadencia-Beta-47.zip"
+                 type="application/octet-stream" sparkle:edSignature="zjAAwot+42bHy4L7R2tSPIwTiFcNMy4/MNkTuSZ1b5eCc7tnYe8ZxJAVP1DNcg4mDIJGSf9wRHB3/RfDFUZTCQ==" length="10154102" />
     </item>
   </channel>
 </rss>
