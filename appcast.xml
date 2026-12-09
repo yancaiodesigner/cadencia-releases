@@ -4,15 +4,21 @@
     <title>Cadência</title>
     <item>
       <title>Cadência 1.0</title>
-      <pubDate>Mon, 07 Dec 2026 20:01:47 +0000</pubDate>
-      <sparkle:version>46</sparkle:version>
+      <pubDate>Wed, 09 Dec 2026 20:23:01 +0000</pubDate>
+      <sparkle:version>61</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Criar com a página completa de Novo post; o botão Novo post abre um pop-up onde o post inteiro é feito (tipo, mídia e legenda, quando sai)</li>
-<li>Abertura animada: a estrela cadente cruza a tela e forma o logo ao abrir o app</li>
-<li>Um clique ou Esc pula a abertura; com Reduzir movimento ligado ela não aparece</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/v46/Cadencia-46.zip"
-                 type="application/octet-stream" sparkle:edSignature="dMn2/3wgAj6a/Kns/ic6NbgqMKF3M1fblLt3klmh5KL636vGRJV7+cOQKgpuydvdy9kZ+DRxOaf/pIMRUSOuDg==" length="8657541" />
+      <description><![CDATA[<ul><li>Login: crie sua conta e entre no app depois que ela for aprovada</li>
+<li>Posts publicados pela nuvem, mesmo com o Mac desligado</li>
+<li>Se a nuvem sair do ar, o app avisa e oferece publicar pelo Mac</li>
+<li>As contas do Instagram acompanham o seu login em outro Mac</li>
+<li>O macOS não pede mais a senha das Chaves a cada atualização</li>
+<li>Perfil: edite seu nome e sua foto</li>
+<li>Até 6 contas do Instagram</li>
+<li>A aba Contas agora se chama Tokens</li>
+<li>Mais segurança e várias correções</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/v61/Cadencia-61.zip"
+                 type="application/octet-stream" sparkle:edSignature="jHq0bA4q+3Rhm7Q/p9FsP51kIqF1wJbwaPrNUF50J69ux5f1VR6hnWznnXY2IzlTVZcMe18enJtP1f8NgZDNBw==" length="9854276" />
     </item>
   </channel>
 </rss>
