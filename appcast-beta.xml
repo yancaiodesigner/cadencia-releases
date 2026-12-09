@@ -4,13 +4,14 @@
     <title>Cadência Beta</title>
     <item>
       <title>Cadência Beta 1.0</title>
-      <pubDate>Wed, 09 Dec 2026 13:34:02 +0000</pubDate>
-      <sparkle:version>60</sparkle:version>
+      <pubDate>Wed, 09 Dec 2026 20:56:45 +0000</pubDate>
+      <sparkle:version>62</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Ajustes: a aba Contas agora se chama Tokens</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-60/Cadencia-Beta-60.zip"
-                 type="application/octet-stream" sparkle:edSignature="amk1GU6Is6rrf9vnxp/4eB5lcRkMMowQYSI5ryyFKiFbxzvurNVLEsbs6uD6pf1X3XPJaqDBxhEPn1BeOuEJBA==" length="10391653" />
+      <description><![CDATA[<ul><li>Sair da conta não apaga mais os tokens do Instagram que ainda não estão guardados na sua conta</li>
+<li>Passar os dados do Mac para outra conta mantém as contas do Instagram que não estavam guardadas</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-62/Cadencia-Beta-62.zip"
+                 type="application/octet-stream" sparkle:edSignature="tDkmjXf7llBbMmWwlIxNFPYkX7oEyRqwlbdcq8ct/wblUsr460/Xh022fE8FFxeH9O190GsFR5zrO8jLvCRVBA==" length="10396728" />
     </item>
   </channel>
 </rss>
