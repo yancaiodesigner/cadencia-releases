@@ -4,21 +4,14 @@
     <title>Cadência</title>
     <item>
       <title>Cadência 1.0</title>
-      <pubDate>Wed, 09 Dec 2026 20:23:01 +0000</pubDate>
-      <sparkle:version>61</sparkle:version>
+      <pubDate>Wed, 09 Dec 2026 21:05:48 +0000</pubDate>
+      <sparkle:version>63</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Login: crie sua conta e entre no app depois que ela for aprovada</li>
-<li>Posts publicados pela nuvem, mesmo com o Mac desligado</li>
-<li>Se a nuvem sair do ar, o app avisa e oferece publicar pelo Mac</li>
-<li>As contas do Instagram acompanham o seu login em outro Mac</li>
-<li>O macOS não pede mais a senha das Chaves a cada atualização</li>
-<li>Perfil: edite seu nome e sua foto</li>
-<li>Até 6 contas do Instagram</li>
-<li>A aba Contas agora se chama Tokens</li>
-<li>Mais segurança e várias correções</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/v61/Cadencia-61.zip"
-                 type="application/octet-stream" sparkle:edSignature="jHq0bA4q+3Rhm7Q/p9FsP51kIqF1wJbwaPrNUF50J69ux5f1VR6hnWznnXY2IzlTVZcMe18enJtP1f8NgZDNBw==" length="9854276" />
+      <description><![CDATA[<ul><li>Sair da conta não apaga mais os tokens do Instagram que ainda não estão guardados na sua conta</li>
+<li>Passar os dados do Mac para outra conta mantém as contas do Instagram que não estavam guardadas</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/v63/Cadencia-63.zip"
+                 type="application/octet-stream" sparkle:edSignature="UKGJBmmpMpu+jxERqFJ8/UmbWw4KaR/e1xa/lRIvAIt2YNUbX4bCFHVium2rPU1vL94Q3UTP+33anJTCVjCODw==" length="9859366" />
     </item>
   </channel>
 </rss>
