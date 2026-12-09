@@ -4,13 +4,13 @@
     <title>Cadência Beta</title>
     <item>
       <title>Cadência Beta 1.0</title>
-      <pubDate>Tue, 08 Dec 2026 17:05:57 +0000</pubDate>
-      <sparkle:version>54</sparkle:version>
+      <pubDate>Wed, 09 Dec 2026 11:28:29 +0000</pubDate>
+      <sparkle:version>55</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Aviso quando a nuvem fica fora do ar e opção de publicar pelo Mac até ela voltar</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-54/Cadencia-Beta-54.zip"
-                 type="application/octet-stream" sparkle:edSignature="JGaVrgfvEwt8jfNRnmaCRrS2ARSedjEHivgxyBmgTByIFpJNhjbDKCyiKMyd+JRvH6I301JJTGZIEjdKMICrAg==" length="10193665" />
+      <description><![CDATA[<ul><li>Segurança: tokens do Instagram no cofre de senhas do Mac, proteção extra do macOS, troca de autenticador pede o código atual, IA de datas pede permissão</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-55/Cadencia-Beta-55.zip"
+                 type="application/octet-stream" sparkle:edSignature="ooL9zcQChJWKZZ+UinlsBM7Fu1gYZS4oxCl9fxiyA1N7yqGqJwOSMXeuXU1YxAySF9V8q4uFNWwNzdhxQM/XBA==" length="10231985" />
     </item>
   </channel>
 </rss>
