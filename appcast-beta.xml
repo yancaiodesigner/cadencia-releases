@@ -4,13 +4,13 @@
     <title>Cadência Beta</title>
     <item>
       <title>Cadência Beta 1.0</title>
-      <pubDate>Wed, 09 Dec 2026 11:28:29 +0000</pubDate>
-      <sparkle:version>55</sparkle:version>
+      <pubDate>Wed, 09 Dec 2026 12:26:28 +0000</pubDate>
+      <sparkle:version>56</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Segurança: tokens do Instagram no cofre de senhas do Mac, proteção extra do macOS, troca de autenticador pede o código atual, IA de datas pede permissão</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-55/Cadencia-Beta-55.zip"
-                 type="application/octet-stream" sparkle:edSignature="ooL9zcQChJWKZZ+UinlsBM7Fu1gYZS4oxCl9fxiyA1N7yqGqJwOSMXeuXU1YxAySF9V8q4uFNWwNzdhxQM/XBA==" length="10231985" />
+      <description><![CDATA[<ul><li>Ao entrar na conta do Cadência, as contas do Instagram voltam conectadas sozinhas (o token acompanha o seu login)</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-56/Cadencia-Beta-56.zip"
+                 type="application/octet-stream" sparkle:edSignature="NfoulkcgXHZ8Paedc06twWI6t4jkWtRHG3TbbDXw5HiQVFcG4NTF0nW35Bg+XWIbUW7aFln0gRQwvbLutFRMAw==" length="10282972" />
     </item>
   </channel>
 </rss>
