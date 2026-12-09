@@ -4,13 +4,13 @@
     <title>Cadência Beta</title>
     <item>
       <title>Cadência Beta 1.0</title>
-      <pubDate>Wed, 09 Dec 2026 13:04:16 +0000</pubDate>
-      <sparkle:version>58</sparkle:version>
+      <pubDate>Wed, 09 Dec 2026 13:21:53 +0000</pubDate>
+      <sparkle:version>59</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Editar nome e foto do perfil; aviso no ícone do perfil quando há pedidos de acesso; até 6 contas do Instagram</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-58/Cadencia-Beta-58.zip"
-                 type="application/octet-stream" sparkle:edSignature="7itr0tNxMp94WsaXmpL6JyA7dYnptOD0zrXu3I2dHOcjj1GQM+bJG0uqSH4c4hxYm/pfTfD52Xuc2odZgafRCg==" length="10377009" />
+      <description><![CDATA[<ul><li>Contas do Instagram voltam conectadas sozinhas ao entrar (correção); o Mac não pede mais a senha das Chaves a cada atualização</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-59/Cadencia-Beta-59.zip"
+                 type="application/octet-stream" sparkle:edSignature="KvNCqZfWUcIiX12eurxtAeQyLBDla887GydDQDmNVyWF+zKJoBUFNHKuxkOKUZlFShekz48NU8LFFHGsaP3JAw==" length="10391608" />
     </item>
   </channel>
 </rss>
