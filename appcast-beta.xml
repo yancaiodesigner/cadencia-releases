@@ -4,14 +4,13 @@
     <title>Cadência Beta</title>
     <item>
       <title>Cadência Beta 1.0</title>
-      <pubDate>Fri, 11 Dec 2026 16:29:12 +0000</pubDate>
-      <sparkle:version>64</sparkle:version>
+      <pubDate>Fri, 11 Dec 2026 18:23:38 +0000</pubDate>
+      <sparkle:version>66</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Abertura mais leve: a animação não trava mais ao abrir o app</li>
-<li>No Painel, clicar no dia aberto fecha a lista do dia; clicar de novo abre</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-64/Cadencia-Beta-64.zip"
-                 type="application/octet-stream" sparkle:edSignature="x73EKshRIkRbWKrI8SG1klu2e2SB2MHtCoJO7J9CyF9wtNvtd3ZPFKoJtOql7B6fID2cdOz3fgoTIKI4Ox11Cw==" length="10424667" />
+      <description><![CDATA[<ul><li>Abertura sem travar: o app termina de carregar por baixo do último quadro da animação</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-66/Cadencia-Beta-66.zip"
+                 type="application/octet-stream" sparkle:edSignature="1bFAqpkzy2M0EJMGx+Q82uqkDBcyH3ORS396UYfSTHZj8U/5Q9CvozDwVdWUhDZC0Vvjrpo6PrHP/6ilskHIBw==" length="10433296" />
     </item>
   </channel>
 </rss>
