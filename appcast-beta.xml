@@ -4,15 +4,14 @@
     <title>Cadência Beta</title>
     <item>
       <title>Cadência Beta 1.0</title>
-      <pubDate>Sat, 12 Dec 2026 14:40:45 +0000</pubDate>
-      <sparkle:version>79</sparkle:version>
+      <pubDate>Sat, 12 Dec 2026 17:49:55 +0000</pubDate>
+      <sparkle:version>80</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Sino de notificações no cabeçalho, ao lado da busca: posts publicados, erros, lembretes do calendário, contas e nuvem num só lugar</li>
-<li>No topo da caixa, o que precisa de você: pedidos de acesso, convites de equipe e versão nova do app</li>
-<li>O número no sino mostra as novidades; clique num aviso para ir direto à tela dele</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-79/Cadencia-Beta-79.zip"
-                 type="application/octet-stream" sparkle:edSignature="RJE3f8HPZVLfCKCHL8qC9JkIV8XOjePp9uqnaiKUChDgxVMLg7fl12TB3J/Rq9dDYWkPCMdZ9lGjIZckh6tPDQ==" length="12966383" />
+      <description><![CDATA[<ul><li>Painel: cartão Demandas de hoje com as demandas das suas equipes (atrasadas primeiro, filtro Todas/Minhas, clique abre a demanda)</li>
+<li>Painel: cartões alinhados, sem espaço vazio embaixo; Próximos mostra mais agendados quando sobra lugar</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-80/Cadencia-Beta-80.zip"
+                 type="application/octet-stream" sparkle:edSignature="02x6nA1Rxg+KhBpZl1YqGyP8hu2ds1a9Ar9HKBZz0AtR4RY4im1foOvenbMJohv/4qiVtOHk3soiq10Hi5TCDw==" length="13159775" />
     </item>
   </channel>
 </rss>
