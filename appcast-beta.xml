@@ -4,13 +4,13 @@
     <title>Cadência Beta</title>
     <item>
       <title>Cadência Beta 1.0</title>
-      <pubDate>Sat, 12 Dec 2026 12:01:42 +0000</pubDate>
-      <sparkle:version>70</sparkle:version>
+      <pubDate>Sat, 12 Dec 2026 12:18:18 +0000</pubDate>
+      <sparkle:version>71</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Equipes com o visual novo: cartões da lista com demandas abertas e atrasadas, nova equipe com foto e link, demanda numa gaveta à direita, filtro por profissional no quadro, clientes e membros redesenhados.</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-70/Cadencia-Beta-70.zip"
-                 type="application/octet-stream" sparkle:edSignature="OzSuMlSTbLOdzlIDj753XOe9A8jlPHpw0lPfAR67PynmW6gwXD2eny4jzovj7uV/E1PEy9YUm2lwUAYnoE5HDw==" length="12603704" />
+      <description><![CDATA[<ul><li>Equipes: gaveta de demanda cobre a janela inteira, calendário 'Dezembro 2026', Quadro geral com número e seta, textos do novo cliente</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-71/Cadencia-Beta-71.zip"
+                 type="application/octet-stream" sparkle:edSignature="iTPPsQF5QhsAdW6XNCCcl8cZudQ/4mGy36tTqH6ucGFjZiNuna9eGtja/7xTCKfMFe3b29ykbNq1CFg5qlRSBw==" length="12596763" />
     </item>
   </channel>
 </rss>
