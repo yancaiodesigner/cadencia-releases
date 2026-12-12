@@ -4,13 +4,13 @@
     <title>Cadência Beta</title>
     <item>
       <title>Cadência Beta 1.0</title>
-      <pubDate>Sat, 12 Dec 2026 14:05:59 +0000</pubDate>
-      <sparkle:version>77</sparkle:version>
+      <pubDate>Sat, 12 Dec 2026 14:14:06 +0000</pubDate>
+      <sparkle:version>78</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Prévia do Novo post na proporção real (largura vem da altura do card); Story sem corte</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-77/Cadencia-Beta-77.zip"
-                 type="application/octet-stream" sparkle:edSignature="2NSez86qEpHT70UUesHejnbmOGS/+/91hzSFrZZpbJtVD+mEhEsHEBDJ1GhHw8GCCxM2jE5hVw22zVyoxdjLDA==" length="12754501" />
+      <description><![CDATA[<ul><li>Story com a mesma altura de card do Feed e do Reels</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-78/Cadencia-Beta-78.zip"
+                 type="application/octet-stream" sparkle:edSignature="PisBRK2p41Jv6ljWAZUira02qvCGyCdT6k/feLzb1Hutw524ShTtDNTttKGo4d82uI5Nx8fZ4OMWI9Np2DCBBA==" length="12756897" />
     </item>
   </channel>
 </rss>
