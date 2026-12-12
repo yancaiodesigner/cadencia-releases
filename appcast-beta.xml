@@ -4,13 +4,13 @@
     <title>Cadência Beta</title>
     <item>
       <title>Cadência Beta 1.0</title>
-      <pubDate>Sat, 12 Dec 2026 02:38:14 +0000</pubDate>
-      <sparkle:version>68</sparkle:version>
+      <pubDate>Sat, 12 Dec 2026 03:42:07 +0000</pubDate>
+      <sparkle:version>69</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Telas de login novas: ilustração animada ao lado de cada etapa e o logo oficial acima do título.</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-68/Cadencia-Beta-68.zip"
-                 type="application/octet-stream" sparkle:edSignature="7bhcGPIFkbOIG/2bZnJgQXIWCzr4UsftCNbS7L+xCb1fqwWEV1VS91pKDDaT1M8Y26ulg2pnef1IG8Hpxbg0Dw==" length="10815883" />
+      <description><![CDATA[<ul><li>Abas com nomes novos (Dashboard, Estúdio, Planner), Histórico dentro do Planner, aba Equipes (equipes, convites, membros e cargos, quadros e demandas, clientes) e botão Criar com o menu novo.</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-69/Cadencia-Beta-69.zip"
+                 type="application/octet-stream" sparkle:edSignature="WCWsyHNCuBNmHVkZQiYe7dX5dcXbr2HKwEiFLpW/KDA5h5FdkargHwAcbnyksSlqM41CSCZb9QJ7e6+rlKL6Ag==" length="12198286" />
     </item>
   </channel>
 </rss>
