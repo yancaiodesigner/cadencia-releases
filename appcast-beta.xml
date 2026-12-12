@@ -4,13 +4,13 @@
     <title>Cadência Beta</title>
     <item>
       <title>Cadência Beta 1.0</title>
-      <pubDate>Fri, 11 Dec 2026 18:23:38 +0000</pubDate>
-      <sparkle:version>66</sparkle:version>
+      <pubDate>Sat, 12 Dec 2026 02:38:14 +0000</pubDate>
+      <sparkle:version>68</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Abertura sem travar: o app termina de carregar por baixo do último quadro da animação</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-66/Cadencia-Beta-66.zip"
-                 type="application/octet-stream" sparkle:edSignature="1bFAqpkzy2M0EJMGx+Q82uqkDBcyH3ORS396UYfSTHZj8U/5Q9CvozDwVdWUhDZC0Vvjrpo6PrHP/6ilskHIBw==" length="10433296" />
+      <description><![CDATA[<ul><li>Telas de login novas: ilustração animada ao lado de cada etapa e o logo oficial acima do título.</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-68/Cadencia-Beta-68.zip"
+                 type="application/octet-stream" sparkle:edSignature="7bhcGPIFkbOIG/2bZnJgQXIWCzr4UsftCNbS7L+xCb1fqwWEV1VS91pKDDaT1M8Y26ulg2pnef1IG8Hpxbg0Dw==" length="10815883" />
     </item>
   </channel>
 </rss>
