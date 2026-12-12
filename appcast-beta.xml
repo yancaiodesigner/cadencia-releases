@@ -4,13 +4,13 @@
     <title>Cadência Beta</title>
     <item>
       <title>Cadência Beta 1.0</title>
-      <pubDate>Sat, 12 Dec 2026 13:27:49 +0000</pubDate>
-      <sparkle:version>74</sparkle:version>
+      <pubDate>Sat, 12 Dec 2026 13:37:30 +0000</pubDate>
+      <sparkle:version>75</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Painel lateral encolhe para ícones; ações do quadro no botão direito; Novo post com margem certa e prévia da altura da coluna; sem borda tracejada; Dashboard volta a ser Painel</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-74/Cadencia-Beta-74.zip"
-                 type="application/octet-stream" sparkle:edSignature="Vlezwbkcna8WplECvacugLsoQGeCAD8hTSVqEfEG5uG3bEHZXAKr0xOQGJrMT/PAUvv91slUq2CRFScrVnOYAw==" length="12717853" />
+      <description><![CDATA[<ul><li>Estúdio ocupa a largura toda; prévia do feed preenche o card; botão direito do quadro só com Renomear e Apagar</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/beta-75/Cadencia-Beta-75.zip"
+                 type="application/octet-stream" sparkle:edSignature="pI0YP20XK1Ldvk2D4r73lFfzp+aGemOeC3XZ0pY1H/YFifJpSISWtfTtQWYkd+OuMxyPNUIXmgNJ0acjDAgTDA==" length="12718983" />
     </item>
   </channel>
 </rss>
