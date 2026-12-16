@@ -4,13 +4,19 @@
     <title>Cadência</title>
     <item>
       <title>Cadência 1.0</title>
-      <pubDate>Fri, 11 Dec 2026 18:33:47 +0000</pubDate>
-      <sparkle:version>67</sparkle:version>
+      <pubDate>Wed, 16 Dec 2026 11:29:38 +0000</pubDate>
+      <sparkle:version>81</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>A tela de abertura não trava mais enquanto o app carrega.</li></ul>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/v67/Cadencia-67.zip"
-                 type="application/octet-stream" sparkle:edSignature="89QuuspasPxX3vjHQ6sCP5ixGdFsmuM+hrnl1k36X9w2yEdzWYsvMsdaLnqgioJfzpT9MFKsAtw6zgBTQwj5Dw==" length="10824755" />
+      <description><![CDATA[<ul><li>Nova aba Equipes: lista, convites, membros, quadros, demandas e clientes</li>
+<li>Botão Criar com menu de Feed, Story, Reels, demanda, cliente e equipe</li>
+<li>Navegação nova: Painel, Estúdio e Planner (Histórico dentro do Planner)</li>
+<li>Painel com cartão Demandas de hoje e sino de notificações</li>
+<li>Telas de login novas e painel lateral que encolhe para ícones</li>
+<li>Novo post com prévia na proporção real do Feed, Story e Reels</li>
+<li>Correções de visual e de revisão em várias telas</li></ul>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/cadencia-releases/releases/download/v81/Cadencia-81.zip"
+                 type="application/octet-stream" sparkle:edSignature="biu0jn+oPVXvkBqVNOqdlqcIvfiK4ADwB/9GVGSTAbJt4pQBOvEiwJfs1kCwttZKkpCFokwZxu4FRjpBLjnqCA==" length="13555002" />
     </item>
   </channel>
 </rss>
